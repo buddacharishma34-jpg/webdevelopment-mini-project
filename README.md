@@ -1,5 +1,9 @@
-# Web development-mini-project
-Name: budda  charishma sri  sai
-Roll no:26001382
-Branch: CSE(DATA SCIENCE)
-Project name:start up landing page design
+# Web Development Mini Project
+
+**Name:** Budda Charishma Sri Sai
+
+**Roll No:** 26001382
+
+**Branch:** CSE (Data Science)
+
+**Project Name:** Start Up Landing Page Design
